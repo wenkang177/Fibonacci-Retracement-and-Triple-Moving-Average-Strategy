@@ -52,15 +52,15 @@ successfully implemented in python and visualization of the entry, exit
 
 Below is trading strategy flowchart:
 
-<img src="/mnt/data/readme_package/media/media/image1.png"
+<img src="image1.png"
 style="width:6.27014in;height:3.47153in" />
 
-<img src="/mnt/data/readme_package/media/media/image2.png"
+<img src="image2.png"
 style="width:6.27014in;height:3.08333in" />
 
 <u>Result:</u>
 
-<img src="/mnt/data/readme_package/media/media/image3.png"
+<img src=image3.png"
 style="width:6.30516in;height:1.3485in" />
 
 \*\* Monkey profit refer trader simple invest without any planning
@@ -93,7 +93,7 @@ reverse. However, the results may be due to a lack of observable
 datasets. It seems that more data may be required to draw conclusive
 insights.
 
-<img src="/mnt/data/readme_package/media/media/image4.png"
+<img src="image4.png"
 style="width:6.27014in;height:1.69653in" />
 
 Limitation:
@@ -118,5 +118,5 @@ a way to mitigate the effects of slippage.
 Below table is a comparison of limit order types and market order types
 under Fibonacci Retracement and TMA strategy
 
-<img src="/mnt/data/readme_package/media/media/image5.png"
+<img src="image5.png"
 style="width:5.44526in;height:1.12174in" />
