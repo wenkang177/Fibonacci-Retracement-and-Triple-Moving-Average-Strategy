@@ -106,23 +106,17 @@ might result in the execution of the transactions at less favourable
 prices than anticipated. This implies that when using the trading
 strategy approach, the entry and exit positions can differ from the
 levels determined using the indicator. Slippage might result in greater
-long-position entrance prices
-
-and lower short-position exit prices. 
+long-position entrance prices and lower short-position exit prices. 
 
 To reduce the consequences of slippage, traders frequently use risk
 management tactics like as establishing stop-loss and take-profit
 levels, placing limit orders, and trading during periods of greater
 liquidity. Making wise trading selections by testing the approach with a
 realistic slippage model and keeping an eye on slippage in real time is
-a way to mitigate the
-
-effects of slippage.
+a way to mitigate the effects of slippage.
 
 Below table is a comparison of limit order types and market order types
-under Fibonacci
-
-Retracement and TMA strategy
+under Fibonacci Retracement and TMA strategy
 
 <img src="/mnt/data/readme_package/media/media/image5.png"
 style="width:5.44526in;height:1.12174in" />
